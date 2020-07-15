@@ -67,7 +67,7 @@ Run DoubletDecon and close graphics device so start fresh for UMAP plot
 dev.off()
 </code></pre>
 
-Create UMAP with DoubletDecon results using Seurat (start here if you have previously ran DoubletDecon
+Create UMAP with DoubletDecon results using Seurat (start here if you have previously ran DoubletDecon)
 <pre><code>DRS_doublet_table=results$DRS_doublet_table
 addmargins(table(DRS_doublet_table$isADoublet))
 DRS_doublet_table$Dlabel=factor(DRS_doublet_table$isADoublet,c(FALSE,TRUE),ordered = T, labels=c("Singlet","Doublet"))
